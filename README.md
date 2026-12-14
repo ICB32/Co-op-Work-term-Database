@@ -15,4 +15,4 @@ Please make sure you have XAMPP with the Apache, phpMyadmin, and MySql installed
 #Demo Walkthrough
 - For Employer Barnes Tech: Create a new posting for semester, location, type, wage and, number of openings, starts pending
 - For Coordinator John Doe: approve it under Posting approvals (or reject a different posting).
-- 
+- For 
