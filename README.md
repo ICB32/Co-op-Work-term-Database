@@ -1,3 +1,5 @@
-# Co-op Work Term Database CP3520 Databases
-Ian Barnes · Colby Jacobs · Brian Ellsworth
+# Co-op Work Term Database
+-Team Members
+    -Ian Barnes, Colby Jacobs, Brian Ellsworth
+For CP3520 Databases
 
